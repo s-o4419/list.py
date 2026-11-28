@@ -61,3 +61,24 @@ for number, subject in enumerate(subjects, start=1):
     print(fruits)
     fruits[0] = "Grapes"
     print(fruits)
+
+# Challenge 7
+# Create a list of five numbers. 
+# Sort the numbers.
+# Change the second number. 
+# Print the updated list.
+
+# Challenge 7: List operations
+
+# Step 1: Create a list of five numbers
+numbers = [42, 7, 19, 3, 25]
+
+# Step 2: Sort the numbers in ascending order
+numbers.sort()
+
+# Step 3: Change the second number (index 1)
+# Let's replace it with a new value, e.g., 99
+numbers[1] = 99
+
+# Step 4: Print the updated list
+print("Updated list:", numbers)

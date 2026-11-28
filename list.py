@@ -1,0 +1,40 @@
+# Lesson 4: Remove items from a list
+# use remove() to remove an item by its value. 
+fruits = ["Apple", "Banana", "Orange"]
+fruits.remove("Banana")
+print(fruits)
+
+# Challenge 4
+# Create a list of five toys. 
+# Remove one toy using remove(). 
+# remove another toy using pop(). 
+# Print the remaining toys. 
+# Create a list of five toys
+toys = ["Teddy Bear", "Doll", "plushie", "Squishie", "Stuffed Animal"]
+
+# Remove one toy using remove()
+toys.remove("Squishie")  # Removes by value
+
+# Remove another toy using pop()
+toys.pop(2)  # Removes by index (Teddy Bear is now at index 2 after removal)
+
+# Print the remaining toys
+print("Remaining toys:", toys)
+
+# Lesson 5: Count and check list items
+# Use len() to count the number of items. 
+# Use in to check whether an item exists. 
+fruits = ["Apple", "Banana", "Orange"]
+print(len(fruits))
+if "Apple" in fruits:
+    print("Apple is in the list")
+else:
+    print("Apple is not in the list!")
+
+# Challenge 5
+# Create a list of five favourite games. 
+# Count the games. 
+# Ask the user to enter a game name. 
+# Check whether the game exists in the list. 
+# Display an appropriate message. 
+

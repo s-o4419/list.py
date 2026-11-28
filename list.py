@@ -44,7 +44,20 @@ fruit = ["Apple", "Banana", "Orange"]
 for fruit in fruit:
     print(fruit)
 
-    # Challenge 6
-    # Create a list of five school subjects. 
-    # Use a for loop to print each subject with its number. 
+# Challenge 6
+# Create a list of five school subjects. 
+# Use a for loop to print each subject with its number. 
     
+# Use a for loop to print each subject with its number
+# enumerate() gives both index and value; start=1 makes numbering start at 1
+for number, subject in enumerate(subjects, start=1):
+    print(f"{number}. {subject}")
+
+    # Lesson 7: Sort and update a list
+    # use sort() to arrange items alphabetically. 
+    # Use an index to change an existing item. 
+    fruits = ["Orange", "Apple", "Banana"]
+    fruits.sort()
+    print(fruits)
+    fruits[0] = "Grapes"
+    print(fruits)

@@ -38,3 +38,13 @@ else:
 # Check whether the game exists in the list. 
 # Display an appropriate message. 
 
+# lesson 6: Loop through a list
+# A for loop allows us to display every item in a list. 
+fruit = ["Apple", "Banana", "Orange"]
+for fruit in fruit:
+    print(fruit)
+
+    # Challenge 6
+    # Create a list of five school subjects. 
+    # Use a for loop to print each subject with its number. 
+    
